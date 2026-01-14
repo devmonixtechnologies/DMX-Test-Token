@@ -1,0 +1,30 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+node_modules
+contracts/node_modules
+frontend/node_modules
+
+# Hardhat artifacts/cache
+contracts/cache
+contracts/artifacts
+
+# Build output
+frontend/.next
+frontend/out
+frontend/dist
+
+# Env files
+.env
+contracts/.env
+frontend/.env.local
+
+# Misc
+.DS_Store
+*.tsbuildinfo
